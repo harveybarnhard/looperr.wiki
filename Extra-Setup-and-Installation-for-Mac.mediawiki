@@ -7,14 +7,17 @@ already benefitting from OpenMP parallelization.
 __TOC__
 
 ==Install OpenMP==
+
 First, we will need to install OpenMP libraries. This
 can be done by running the following command in the Mac
 terminal:
+
 ```shell
 brew install libomp
 ```
-If you have any problems, you might have to install the 
-[Homebrew package manager](https://brew.sh/).
+If you have any problems, you might have to install 
+<a href="https://brew.sh/">the Homebrew package manager</a>.
+
 ==Install Compiler with OpenMP support==
 The easiest way to get OpenMP support for looperr on a Mac 
 is to change the default R compiler to gcc from
