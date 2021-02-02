@@ -22,7 +22,7 @@ If you have any problems, you might have to install
 The easiest way to get OpenMP support for looperr on a Mac 
 is to change the default R compiler to gcc from
 clang. Before installing,
-we remove gfortran (fortran compiler) because `brew install gcc` will install
+we remove gfortran (fortran compiler) because <code>brew install gcc</code> will install
 its own version
 ```shell
 rm '/usr/local/bin/gfortran'
@@ -32,7 +32,7 @@ brew install gcc
 We next create a Makevars file which sets the default C, C++, and Fortran
 compilers that R will use when compiling packages. In this case, we are
 setting the default compiler to gcc version 10. You can create this file "by hand"
-in the `~/.R` directory but you might as well just create it in the terminal as follows:
+in the <code>~/.R</code> directory but you might as well just create it in the terminal as follows:
 ```shell
 mkdir ~/.R
 touch ~/.R/Makevars
